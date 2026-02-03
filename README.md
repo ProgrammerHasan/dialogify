@@ -48,7 +48,7 @@ showConfirmationDialog(
   confirmText: "Yes, Delete",
   cancelText: "Cancel",
   onConfirm: () {
-    print("Confirmed !");
+    print("Confirmed!");
   },
   onCancel: () {
     print("Cancelled!");
@@ -63,7 +63,7 @@ showInfoDialog(
   subtitle: "Version 2.0 is now available for download.",
   closeText: "Got it",
   onClose: () {
-    print("Dialog closed");
+    print("Dialog closed.");
   },
 );
 ```
