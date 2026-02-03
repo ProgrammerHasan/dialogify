@@ -48,7 +48,7 @@ showConfirmationDialog(
   confirmText: "Yes, Delete",
   cancelText: "Cancel",
   onConfirm: () {
-    print("Confirmed!");
+    print("Confirmed !");
   },
   onCancel: () {
     print("Cancelled!");
